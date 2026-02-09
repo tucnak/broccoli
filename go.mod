@@ -1,10 +1,17 @@
-module aletheia.icu/broccoli
+module github.com/humans-group/broccoli
 
-go 1.13
+go 1.22
 
 require (
-	aletheia.icu/broccoli/fs v0.0.0-20200420162907-e7ff440cf358
+	github.com/humans-group/broccoli/fs v0.0.0-20260209121451-03ce2ebe31a4
+	github.com/sabhiram/go-gitignore v0.0.0-20210923224102-525f6e181f06
+	github.com/stretchr/testify v1.11.1
+)
+
+require (
+	github.com/andybalholm/brotli v1.2.0 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
-	github.com/sabhiram/go-gitignore v0.0.0-20180611051255-d3107576ba94
-	github.com/stretchr/testify v1.5.1
+	github.com/pkg/errors v0.9.1 // indirect
+	github.com/pmezard/go-difflib v1.0.0 // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
