@@ -334,3 +334,18 @@ func TestHttpFileServer(t *testing.T) {
 	assert.Equal(t, data, orig)
 	t.Log(string(data))
 }
+
+func TestOutputName(t *testing.T) {
+	for _, tt := range []struct {
+		input, output, want string
+	}{
+		{"domains", "", "domains.gen.go"},
+		{"domains.go", "", "domains.gen.go"},
+		{"domains", "assets", "assets.gen.go"},
+		{"domains", "assets.gen.go", "assets.gen.go"},
+		{"domains", "domains.go", "domains.go"},
+		{"domains", "dir.v1/assets.test.go", "dir.v1/assets.test.go"},
+	} {
+		assert.Equal(t, tt.want, outputName(tt.input, tt.output))
+	}
+}
