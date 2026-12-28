@@ -72,7 +72,7 @@ Options:
 	-src folder[,file,file2]
 		The input files and directories, "public" by default.
 	-o
-		Name of the generated file, follows input by default.
+		Output .go filename or base name for a .gen.go file. Defaults to the input name.
 	-var=br
 		Name of the exposed variable, "br" by default.
 	-include *.html,*.css
